@@ -1,1 +1,4 @@
-fastapi\nuvicorn[standard]\nsqlalchemy\npydantic\n
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
